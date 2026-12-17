@@ -1,0 +1,11 @@
+# Drawing-to-BOQ engine dependencies
+#   install:  pip3 install -r requirements.txt
+#   verify :  python3 -P -c "import ezdxf, openpyxl; print('ok')"
+
+ezdxf>=1.1           # DXF reading (pulls typing_extensions on some setups)
+typing_extensions>=4.0
+openpyxl>=3.1        # Excel export
+
+# Optional - only needed for IFC input. Not on PyPI for every platform:
+#   pip3 install ifcopenshell
+# The scripts detect its absence and degrade to inspection only.

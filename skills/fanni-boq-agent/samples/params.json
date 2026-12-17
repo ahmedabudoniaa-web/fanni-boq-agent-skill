@@ -1,0 +1,11 @@
+{
+  "storey": { "name": "الدور الأرضي", "height_m": 3.20 },
+  "slab": { "thickness_m": 0.18 },
+  "beam": { "width_m": 0.30, "depth_m": 0.60 },
+  "footing": { "thickness_m": 0.40 },
+  "plain_concrete": { "thickness_m": 0.10, "extension_m": 0.10 },
+  "excavation": { "depth_m": 1.50, "working_space_m": 0.25 },
+  "openings": { "deduct_threshold_m2": 0.50 },
+  "formwork": { "beam_column_contact_deduct_threshold_m2": 1.00 },
+  "rebar": null
+}

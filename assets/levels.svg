@@ -5,7 +5,7 @@
   </defs>
   <rect width="1200" height="430" fill="#071221"/>
   <text x="1150" y="52" fill="#cfe4fa" font-size="22" text-anchor="end" font-weight="700">ثلاثة مستويات للحصر — المستخدم يختار، لا النظام</text>
-  <text x="1150" y="78" fill="#7fa6c9" font-size="14" text-anchor="end">التحويل بين المستويات يتم من البيانات المحفوظة، بلا إعادة تحليل وبلا تكلفة ذكاء اصطناعي جديدة</text>
+  <text x="1150" y="78" fill="#7fa6c9" font-size="14" text-anchor="end">التحويل بين المستويات: إعادة تشغيل الحساب على نفس العناصر المستخرجة، بلا إعادة تحليل المخطط</text>
 
   <!-- card 3 (right = first in RTL) -->
   <rect x="810" y="104" width="340" height="272" rx="14" fill="url(#g1)" stroke="#1d3a58"/>
@@ -19,7 +19,7 @@
   </g>
   <text x="1122" y="296" fill="#f2a33c" font-size="13" text-anchor="end">بلا تفاصيل العناصر وبلا جداول تسليح</text>
   <rect x="838" y="318" width="284" height="34" rx="8" fill="#0e2338"/>
-  <text x="1108" y="340" fill="#8fb6dd" font-size="12.5" text-anchor="end">الأقل تكلفة تشغيلية</text>
+  <text x="1108" y="340" fill="#8fb6dd" font-size="12.5" text-anchor="end">الأسرع للمراجعة</text>
 
   <!-- card 2 (middle, default) -->
   <rect x="430" y="104" width="340" height="272" rx="14" fill="url(#g2)" stroke="#2f80ed" stroke-width="2"/>
@@ -35,7 +35,7 @@
     <text x="742" y="284" text-anchor="end">• أعمدة أسعار اختيارية فارغة</text>
   </g>
   <rect x="458" y="318" width="284" height="34" rx="8" fill="#0e2338"/>
-  <text x="728" y="340" fill="#8fb6dd" font-size="12.5" text-anchor="end">التوازن بين التفصيل والتكلفة</text>
+  <text x="728" y="340" fill="#8fb6dd" font-size="12.5" text-anchor="end">الأنسب للتسعير والمناقصات</text>
 
   <!-- card 1 (left) -->
   <rect x="50" y="104" width="340" height="272" rx="14" fill="url(#g1)" stroke="#1d3a58"/>
@@ -44,12 +44,12 @@
   <text x="362" y="172" fill="#7fa6c9" font-size="13" text-anchor="end">تدقيق هندسي ومراجعة تفصيلية</text>
   <g font-size="13.5" fill="#dbe9f8">
     <text x="362" y="206" text-anchor="end">• حصر كل عنصر بمعرّفه</text>
-    <text x="362" y="232" text-anchor="end">• تسليح حسب الأقطار + BBS</text>
+    <text x="362" y="232" text-anchor="end">• تسليح حسب الأقطار من جدول مُورَّد</text>
     <text x="362" y="258" text-anchor="end">• معادلات ومراجع الأبعاد</text>
     <text x="362" y="284" text-anchor="end">• كشف التكرارات والتعارضات</text>
   </g>
   <rect x="78" y="318" width="284" height="34" rx="8" fill="#0e2338"/>
   <text x="348" y="340" fill="#8fb6dd" font-size="12.5" text-anchor="end">عند توافر البيانات فقط — بلا افتراضات صامتة</text>
 
-  <text x="1150" y="408" fill="#5f87ab" font-size="12.5" text-anchor="end">لا يرفع الوكيل مستوى العمل تلقائيًا إلى تنفيذ أكثر تكلفة دون موافقة المستخدم</text>
+  <text x="1150" y="408" fill="#5f87ab" font-size="12.5" text-anchor="end">المستوى يُمرَّر إلى boq_quantities.py --level  ·  المستخدم يختار، لا النظام</text>
 </svg>

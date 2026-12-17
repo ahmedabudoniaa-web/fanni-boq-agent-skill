@@ -1,0 +1,9 @@
+{
+  "roles": {
+    "columns": ["S-COL"],
+    "beams": ["S-BEAM"],
+    "slabs": ["S-SLAB"],
+    "footings": ["S-FND"],
+    "openings": ["S-OPEN"]
+  }
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# run artefacts
+work/
+*.xlsx
+!skills/fanni-boq-agent/samples/*.xlsx
+elements.json
+boq.json
+inspect.json
