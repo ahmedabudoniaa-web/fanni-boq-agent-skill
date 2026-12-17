@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1a2e"/>
+      <stop offset="100%" stop-color="#071221"/>
+    </linearGradient>
+    <linearGradient id="btn1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2f80ed"/>
+      <stop offset="100%" stop-color="#1e5fc4"/>
+    </linearGradient>
+    <linearGradient id="btn2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f2a33c"/>
+      <stop offset="100%" stop-color="#d9822b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="660" fill="url(#bg)"/>
+  <g opacity="0.07" stroke="#9fd0ff" stroke-width="1">
+    <path d="M0 60H1200M0 180H1200M0 300H1200M0 420H1200M0 540H1200"/>
+    <path d="M100 0V660M300 0V660M500 0V660M700 0V660M900 0V660M1100 0V660"/>
+  </g>
+
+  <!-- window chrome -->
+  <rect x="32" y="28" width="1136" height="600" rx="16" fill="#0e2237" stroke="#1d3a58"/>
+  <circle cx="64" cy="58" r="6" fill="#ef6b6b"/><circle cx="84" cy="58" r="6" fill="#f2c14e"/><circle cx="104" cy="58" r="6" fill="#59c17a"/>
+  <text x="1136" y="63" fill="#8fb6dd" font-size="15" text-anchor="end">الفني · جدول الكميات</text>
+  <line x1="32" y1="84" x2="1168" y2="84" stroke="#1d3a58"/>
+
+  <!-- chat column (right, RTL) -->
+  <rect x="830" y="104" width="318" height="500" rx="12" fill="#0b1b2d" stroke="#1d3a58"/>
+  <text x="1128" y="134" fill="#cfe4fa" font-size="15" text-anchor="end" font-weight="600">المحادثة</text>
+
+  <rect x="862" y="150" width="266" height="54" rx="10" fill="#17344f"/>
+  <text x="1112" y="173" fill="#dfecfa" font-size="13" text-anchor="end">احسب لي كميات هذا المخطط</text>
+  <text x="1112" y="192" fill="#7fa6c9" font-size="11" text-anchor="end">plan-structural-r3.dxf</text>
+
+  <rect x="850" y="218" width="278" height="86" rx="10" fill="#122c45"/>
+  <text x="1112" y="242" fill="#9fd0ff" font-size="12" text-anchor="end">اكتشفت: DXF · وحدات mm · 3 أدوار</text>
+  <text x="1112" y="262" fill="#9fd0ff" font-size="12" text-anchor="end">طبقات الأعمدة والكمرات والبلاطات</text>
+  <text x="1112" y="282" fill="#f2a33c" font-size="12" text-anchor="end">غير متوفر: جداول التسليح</text>
+
+  <rect x="850" y="318" width="278" height="112" rx="10" fill="#122c45"/>
+  <text x="1112" y="342" fill="#cfe4fa" font-size="12" text-anchor="end">ما مستوى التفاصيل المطلوب؟</text>
+  <rect x="1012" y="354" width="100" height="28" rx="14" fill="#16344e" stroke="#2f80ed"/>
+  <text x="1062" y="373" fill="#9fd0ff" font-size="12" text-anchor="middle">مختصر</text>
+  <rect x="898" y="354" width="104" height="28" rx="14" fill="#2f80ed"/>
+  <text x="950" y="373" fill="#ffffff" font-size="12" text-anchor="middle">قياسي ✓</text>
+  <rect x="1012" y="390" width="100" height="28" rx="14" fill="#16344e" stroke="#2f80ed"/>
+  <text x="1062" y="409" fill="#9fd0ff" font-size="12" text-anchor="middle">تفصيلي</text>
+
+  <rect x="850" y="444" width="278" height="60" rx="10" fill="#122c45"/>
+  <text x="1112" y="468" fill="#9fd0ff" font-size="12" text-anchor="end">النطاق: 3 أدوار · 42 عنصرًا</text>
+  <text x="1112" y="488" fill="#7fa6c9" font-size="12" text-anchor="end">بلا إعادة تحليل عند التعديل</text>
+
+  <!-- table -->
+  <rect x="52" y="104" width="756" height="420" rx="12" fill="#0b1b2d" stroke="#1d3a58"/>
+  <text x="788" y="134" fill="#cfe4fa" font-size="15" text-anchor="end" font-weight="600">جدول الكميات — المستوى القياسي</text>
+
+  <rect x="72" y="150" width="716" height="34" rx="6" fill="#16304a"/>
+  <text x="772" y="172" fill="#9fd0ff" font-size="12" text-anchor="end">البند</text>
+  <text x="470" y="172" fill="#9fd0ff" font-size="12" text-anchor="end">الوحدة</text>
+  <text x="590" y="172" fill="#9fd0ff" font-size="12" text-anchor="end">الكمية</text>
+  <text x="250" y="172" fill="#9fd0ff" font-size="12" text-anchor="end">الحالة</text>
+  <text x="140" y="172" fill="#9fd0ff" font-size="12" text-anchor="end">المصدر</text>
+
+  <g font-size="12.5">
+    <rect x="72" y="190" width="716" height="32" fill="#0e2338"/>
+    <text x="772" y="211" fill="#e4eefb" text-anchor="end">خرسانة مسلحة — أعمدة</text>
+    <text x="470" y="211" fill="#cfe4fa" text-anchor="end">m³</text>
+    <text x="590" y="211" fill="#ffffff" text-anchor="end">38.40</text>
+    <rect x="186" y="195" width="66" height="21" rx="10" fill="#17422c"/><text x="219" y="210" fill="#6fdc9b" font-size="11" text-anchor="middle">محسوب</text>
+    <text x="140" y="211" fill="#7fa6c9" text-anchor="end">S-COL</text>
+
+    <rect x="72" y="224" width="716" height="32" fill="#0b1b2d"/>
+    <text x="772" y="245" fill="#e4eefb" text-anchor="end">خرسانة مسلحة — كمرات</text>
+    <text x="470" y="245" fill="#cfe4fa" text-anchor="end">m³</text>
+    <text x="590" y="245" fill="#ffffff" text-anchor="end">52.17</text>
+    <rect x="186" y="229" width="66" height="21" rx="10" fill="#17422c"/><text x="219" y="244" fill="#6fdc9b" font-size="11" text-anchor="middle">محسوب</text>
+    <text x="140" y="245" fill="#7fa6c9" text-anchor="end">S-BEAM</text>
+
+    <rect x="72" y="258" width="716" height="32" fill="#0e2338"/>
+    <text x="772" y="279" fill="#e4eefb" text-anchor="end">خرسانة مسلحة — بلاطات</text>
+    <text x="470" y="279" fill="#cfe4fa" text-anchor="end">m³</text>
+    <text x="590" y="279" fill="#ffffff" text-anchor="end">146.90</text>
+    <rect x="186" y="263" width="66" height="21" rx="10" fill="#17422c"/><text x="219" y="278" fill="#6fdc9b" font-size="11" text-anchor="middle">محسوب</text>
+    <text x="140" y="279" fill="#7fa6c9" text-anchor="end">S-SLAB</text>
+
+    <rect x="72" y="292" width="716" height="32" fill="#0b1b2d"/>
+    <text x="772" y="313" fill="#e4eefb" text-anchor="end">قوالب (Formwork)</text>
+    <text x="470" y="313" fill="#cfe4fa" text-anchor="end">m²</text>
+    <text x="590" y="313" fill="#ffffff" text-anchor="end">1,284.60</text>
+    <rect x="186" y="297" width="66" height="21" rx="10" fill="#17422c"/><text x="219" y="312" fill="#6fdc9b" font-size="11" text-anchor="middle">محسوب</text>
+    <text x="140" y="313" fill="#7fa6c9" text-anchor="end">مشتق</text>
+
+    <rect x="72" y="326" width="716" height="32" fill="#0e2338"/>
+    <text x="772" y="347" fill="#e4eefb" text-anchor="end">حديد تسليح (كل الأقطار)</text>
+    <text x="470" y="347" fill="#cfe4fa" text-anchor="end">ton</text>
+    <text x="590" y="347" fill="#f2a33c" text-anchor="end">— </text>
+    <rect x="178" y="331" width="74" height="21" rx="10" fill="#4a3312"/><text x="215" y="346" fill="#f2c14e" font-size="11" text-anchor="middle">بيانات ناقصة</text>
+    <text x="140" y="347" fill="#7fa6c9" text-anchor="end">—</text>
+
+    <rect x="72" y="360" width="716" height="32" fill="#0b1b2d"/>
+    <text x="772" y="381" fill="#e4eefb" text-anchor="end">حفر وردم</text>
+    <text x="470" y="381" fill="#cfe4fa" text-anchor="end">m³</text>
+    <text x="590" y="381" fill="#ffffff" text-anchor="end">410.25</text>
+    <rect x="186" y="365" width="66" height="21" rx="10" fill="#17422c"/><text x="219" y="380" fill="#6fdc9b" font-size="11" text-anchor="middle">محسوب</text>
+    <text x="140" y="381" fill="#7fa6c9" text-anchor="end">FND</text>
+  </g>
+
+  <rect x="72" y="404" width="716" height="38" rx="6" fill="#132b43"/>
+  <text x="772" y="428" fill="#9fd0ff" font-size="12" text-anchor="end">كل كمية مرتبطة بمعادلتها ومصدرها في الملف · التقديري موسوم دائمًا</text>
+
+  <!-- buttons -->
+  <rect x="520" y="462" width="268" height="44" rx="10" fill="url(#btn1)"/>
+  <text x="654" y="490" fill="#ffffff" font-size="15" text-anchor="middle" font-weight="600">إضافة إلى مشروع</text>
+  <rect x="236" y="462" width="268" height="44" rx="10" fill="url(#btn2)"/>
+  <text x="370" y="490" fill="#20160a" font-size="15" text-anchor="middle" font-weight="600">تنزيل Excel</text>
+
+  <text x="788" y="560" fill="#6d93b6" font-size="12.5" text-anchor="end">الزرّان لا يعيدان تحليل المخطط ولا يستدعيان الذكاء الاصطناعي من جديد</text>
+  <text x="788" y="584" fill="#6d93b6" font-size="12.5" text-anchor="end">مثال توضيحي للواجهة — الأرقام للعرض فقط</text>
+</svg>
